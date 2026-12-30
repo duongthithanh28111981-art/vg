@@ -1,0 +1,8 @@
+<resources>
+    <color name="bg_dark">#0A0A0F</color>
+    <color name="bg_card">#14141F</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_dim">#8A8AA0</color>
+    <color name="green_on">#00E676</color>
+    <color name="red_off">#FF5252</color>
+</resources>
